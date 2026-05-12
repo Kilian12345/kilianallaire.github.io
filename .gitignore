@@ -1,0 +1,105 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/
+.yarn-cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+.astro/
+.vercel/
+.netlify/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Cache
+.cache/
+.parcel-cache/
+.turbo/
+.eslintcache
+.stylelintcache
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing / coverage
+coverage/
+.playwright/
+test-results/
+
+# AI agents / Claude
+.claude/
+claude.md
+CLAUDE.local.md
+.ai/
+.agent/
+agents/
+.agent-cache/
+.ai-cache/
+.cursor/
+.copilot/
+.continue/
+.aider*
+aider.chat.history.md
+aider.input.history
+aider.tags.cache.v3/
+.roo/
+.cline/
+kilocode/
+
+# Obsidian
+.obsidian/workspace*
+.obsidian/cache/
+.obsidian/plugins/*/data.json
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
+.obsidian/themes/
+.trash/
+*.canvas
+
+# Personal notes / drafts
+notes/
+drafts/
+private/
+scratch/
+.todo/
+TODO.local.md
+
+# Assets working files
+*.psd
+*.ai
+*.afdesign
+*.afphoto
+*.sketch
+
+# Local database / generated content
+*.sqlite
+*.sqlite3
+*.db
+data/local/
+tmp/
+temp/
